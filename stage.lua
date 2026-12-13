@@ -312,7 +312,6 @@ function stage:GO_Update(dt)
     player.hit = false
     player.hitSPR_T = 0.2
     player.inv_T = 1
-    self.lvl = 1
     self.switchSND_P = false
     self.GO_draw_T = 2
     self.GO_draw   = false
@@ -353,6 +352,7 @@ function stage:GO_Update(dt)
     switchSND:play()
     self.GO_set = false
     self.GO_draw_T = 2
+    self.lvl = 1
     self.GO_draw = false
     hitSND:stop()
     selectSND:play()
@@ -363,6 +363,7 @@ function stage:GO_Update(dt)
     switchSND:play()
     self.GO_set = false
     self.GO_draw = false
+    self.lvl = 1
     self.GO_draw_T = 2
     hitSND:stop()
     selectSND:play()
