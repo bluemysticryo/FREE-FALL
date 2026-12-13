@@ -217,19 +217,6 @@ function enemies:Draw()
 
       love.graphics.setColor(1,1,1,0.5)
       if v.anim >= 0.3 then
-        love.graphics.draw(enemiesSPR, koopaSPR4, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
-      elseif v.anim >= 0.2 then
-        love.graphics.draw(enemiesSPR, koopaSPR1, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
-      elseif v.anim >= 0.1 then
-        love.graphics.draw(enemiesSPR, koopaSPR2, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
-      else
-        love.graphics.draw(enemiesSPR, koopaSPR3, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
-      end
-
-    elseif v.dir == 1 then
-
-      love.graphics.setColor(1,1,1,0.5)
-      if v.anim >= 0.3 then
         love.graphics.draw(enemiesSPR, koopaSPR4, v.x - 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
       elseif v.anim >= 0.2 then
         love.graphics.draw(enemiesSPR, koopaSPR1, v.x - 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
@@ -237,6 +224,19 @@ function enemies:Draw()
         love.graphics.draw(enemiesSPR, koopaSPR2, v.x - 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
       else
         love.graphics.draw(enemiesSPR, koopaSPR3, v.x - 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
+      end
+
+    elseif v.dir == 1 then
+
+      love.graphics.setColor(1,1,1,0.5)
+      if v.anim >= 0.3 then
+        love.graphics.draw(enemiesSPR, koopaSPR4, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
+      elseif v.anim >= 0.2 then
+        love.graphics.draw(enemiesSPR, koopaSPR1, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
+      elseif v.anim >= 0.1 then
+        love.graphics.draw(enemiesSPR, koopaSPR2, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
+      else
+        love.graphics.draw(enemiesSPR, koopaSPR3, v.x + 8, v.y, 0, 1, 1, v.size / 2, v.size / 2)
       end
 
     end
